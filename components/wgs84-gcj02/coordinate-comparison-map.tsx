@@ -35,15 +35,13 @@ export function CoordinateComparisonMap({
             {
                 color: WGS84_MARKER_COLOR,
                 coordinates: [longitude, latitude],
-                popup: labels.wgs84Marker,
             },
             {
                 color: GCJ02_MARKER_COLOR,
                 coordinates: [gcj02.lng, gcj02.lat],
-                popup: labels.gcj02Marker,
             },
         ];
-    }, [labels.gcj02Marker, labels.wgs84Marker]);
+    }, []);
     const defaultMarkers = useMemo(
         () => createCoordinateMarkers(DEFAULT_CENTER),
         [createCoordinateMarkers],

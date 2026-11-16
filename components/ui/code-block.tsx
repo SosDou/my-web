@@ -208,6 +208,9 @@ function CodeBlockContent({
   const lines = typeof children === "string" && (lineNumbers || language)
     ? highlightedLines ?? code.replace(/\n$/, "").split("\n")
     : null
+  const lineNumberWidth = String(
+    startLine + Math.max((lines?.length ?? 1) - 1, 0)
+  ).length
 
   return (
     <pre
@@ -236,6 +239,7 @@ function CodeBlockContent({
                   <span
                     aria-hidden="true"
                     className="me-4 select-none text-end text-[color:var(--color-text-secondary)] opacity-60"
+                    style={{ width: `${lineNumberWidth}ch` }}
                   >
                     {startLine + index}
                   </span>

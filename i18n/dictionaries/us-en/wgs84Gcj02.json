@@ -19,15 +19,13 @@
     "longitudeRange": "Longitude range",
     "latitudeRange": "Latitude range",
     "colorLegend": "Offset (low → high)",
-    "description": "The surface shows coordinate offsets in degrees after ellipsoid correction, within the rectangular screening bounds. Height is amplified using the current view's minimum and maximum so variations are visible; colors follow the same range. Drag to rotate, use the wheel or two fingers to zoom, and select Reset view to restore the initial angle.",
+    "description": "The surface shows coordinate offsets in degrees after ellipsoid correction, within the rectangular screening bounds.",
     "webglUnavailable": "This browser cannot display the 3D surface."
   },
   "map": {
     "legendLabel": "Coordinate marker color legend",
     "wgs84Coordinate": "WGS84 coordinate",
-    "gcj02Coordinate": "GCJ02 coordinate",
-    "wgs84Marker": "WGS84",
-    "gcj02Marker": "GCJ02"
+    "gcj02Coordinate": "GCJ02 coordinate"
   },
   "sections": {
     "overview": {
@@ -93,7 +91,8 @@
       "termination": "Set a maximum iteration count N and an error threshold ε. Stop iterating when the errors in both directions are below the threshold:",
       "terminationLimit": "The maximum iteration count provides a safety limit. If the error threshold is still not met when the limit is reached, the program should stop and either return the current approximation or report that the calculation did not converge, according to the application's needs.",
       "resultTitle": "5. Obtain the WGS-84 coordinate",
-      "result": "Once the termination condition is met, use the current estimate as the inverse-converted WGS-84 coordinate:"
+      "result": "Once the termination condition is met, use the current estimate as the inverse-converted WGS-84 coordinate:",
+      "summary": "Put simply, the method repeatedly converts an assumed WGS-84 coordinate to GCJ-02 and adjusts the estimate so that the converted coordinate gets as close as possible to the actual GCJ-02 coordinate, ultimately producing an approximation of the true WGS-84 coordinate."
     },
     "origins": {
       "title": "Wait—where do these formulas come from?",

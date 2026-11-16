@@ -22,7 +22,6 @@ export type VisualizationWindowProps<ViewId extends string> = {
     defaultViewId?: ViewId;
     onViewChange?: (viewId: ViewId) => void;
     onResetView?: (viewId: ViewId) => void;
-    name?: ReactNode;
     tabListLabel?: string;
     resetLabel?: string;
     className?: string;
@@ -37,7 +36,6 @@ export function VisualizationWindow<ViewId extends string>({
     defaultViewId,
     onViewChange,
     onResetView,
-    name,
     tabListLabel,
     resetLabel,
     className,
@@ -69,10 +67,7 @@ export function VisualizationWindow<ViewId extends string>({
             <header className="border-b border-[var(--color-border)] px-4 pb-3 pt-4">
                 <div className="flex items-start justify-between gap-3">
                     <div>
-                        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--ds-color-accent-strong)]">
-                            {name ?? translations.name}
-                        </p>
-                        <h3 id={titleId} className="mt-1 text-lg font-semibold leading-6">
+                        <h3 id={titleId} className="text-lg font-semibold leading-6">
                             {selectedView.title}
                         </h3>
                     </div>

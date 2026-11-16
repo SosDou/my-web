@@ -19,15 +19,13 @@
     "longitudeRange": "经度范围",
     "latitudeRange": "纬度范围",
     "colorLegend": "偏移量（低 → 高）",
-    "description": "曲面显示矩形筛选范围内、经过椭球体修正后的坐标角度偏移。竖向高度按当前视图的最小值与最大值放大，以便观察变化；颜色也对应这一范围。拖动旋转，滚轮或双指缩放，点击重置视图可恢复初始角度。",
+    "description": "曲面显示矩形筛选范围内、经过椭球体修正后的坐标角度偏移。",
     "webglUnavailable": "此浏览器无法显示三维曲面。"
   },
   "map": {
     "legendLabel": "坐标标记颜色图例",
     "wgs84Coordinate": "WGS84 坐标",
-    "gcj02Coordinate": "GCJ02 坐标",
-    "wgs84Marker": "WGS84",
-    "gcj02Marker": "GCJ02"
+    "gcj02Coordinate": "GCJ02 坐标"
   },
   "sections": {
     "overview": {
@@ -93,7 +91,8 @@
       "termination": "设置最大迭代次数 N 和误差阈值 ε。当两个方向的误差都小于阈值时终止迭代：",
       "terminationLimit": "最大迭代次数用于提供安全上限。如果达到上限后仍未满足误差阈值，程序应停止计算，并根据业务需求返回当前近似结果或报告未收敛。",
       "resultTitle": "5. 得到 WGS-84 坐标",
-      "result": "满足终止条件后，当前估计值即作为反算得到的 WGS-84 坐标："
+      "result": "满足终止条件后，当前估计值即作为反算得到的 WGS-84 坐标：",
+      "summary": "简单来说，就是将一个假定的 WGS-84 不断转换为 GCJ-02 坐标，通过不断调整转换后的坐标，使其尽可能接近实际的 GCJ-02 坐标，最终得到一个近似于真实 WGS-84 坐标的解。"
     },
     "origins": {
       "title": "等一下！这些公式是怎么来的？",

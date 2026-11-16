@@ -136,6 +136,7 @@ export function WGS84GCJ02Article({
                 <p className="font-semibold">{inverse.resultTitle}</p>
                 <p>{inverse.result}</p>
                 <MathBlock>{WGS84GCJ02Formulas.gcj02ToWgs84LongitudeAndLatitudeString}</MathBlock>
+                <p>{inverse.summary}</p>
 
                 <h2 id="wait-why" className="scroll-mt-6">{origins.title}</h2>
                 <p>{origins.questionIntroduction}</p>
@@ -171,7 +172,7 @@ export function WGS84GCJ02Article({
                 <MathBlock>{WGS84GCJ02Formulas.sineFunctionPeriodExampleString}</MathBlock>
                 <p>{sine.tableIntroduction}</p>
 
-                <table>
+                <table className="mx-auto w-fit text-center">
                     <thead>
                         <tr>
                             <th scope="col">{sine.functionHeader}</th>
