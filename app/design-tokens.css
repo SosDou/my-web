@@ -141,11 +141,12 @@
   --ds-button-height-lg: var(--ds-space-40);
   --ds-button-padding-inline: var(--ds-space-12);
   --ds-button-radius: var(--ds-radius-sm);
-  --ds-button-primary-background: #006b8f;
-  --ds-button-primary-background-hover: #005474;
-  --ds-button-secondary-background: #8b3450;
-  --ds-button-secondary-background-hover: #70283f;
+  --ds-button-primary-background: var(--ds-color-brand-primary);
+  --ds-button-primary-background-hover: var(--ds-color-brand-primary-hover);
+  --ds-button-secondary-background: var(--ds-color-brand-secondary);
+  --ds-button-secondary-background-hover: var(--ds-color-brand-secondary-hover);
   --ds-button-disabled-background: #57606a;
+  --ds-button-disabled-foreground: #ffffff;
   --ds-button-foreground: #ffffff;
   --ds-input-height-sm: var(--ds-space-32);
   --ds-input-height: 36px;

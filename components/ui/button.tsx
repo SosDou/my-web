@@ -7,11 +7,11 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-[var(--ds-button-primary-background)] text-[color:var(--ds-button-foreground)] hover:bg-[var(--ds-button-primary-background-hover)] disabled:bg-[var(--ds-button-disabled-background)] disabled:opacity-100",
+        default: "bg-[var(--ds-button-primary-background)] text-[color:var(--ds-button-foreground)] hover:bg-[var(--ds-button-primary-background-hover)] disabled:bg-[var(--ds-button-disabled-background)] disabled:text-[color:var(--ds-button-disabled-foreground)] disabled:opacity-100",
         outline:
           "border-border bg-background hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50",
         secondary:
-          "bg-[var(--ds-button-secondary-background)] text-[color:var(--ds-button-foreground)] hover:bg-[var(--ds-button-secondary-background-hover)] disabled:bg-[var(--ds-button-disabled-background)] disabled:opacity-100 aria-expanded:bg-[var(--ds-button-secondary-background)] aria-expanded:text-[color:var(--ds-button-foreground)]",
+          "bg-[var(--ds-button-secondary-background)] text-[color:var(--ds-button-foreground)] hover:bg-[var(--ds-button-secondary-background-hover)] disabled:bg-[var(--ds-button-disabled-background)] disabled:text-[color:var(--ds-button-disabled-foreground)] disabled:opacity-100 aria-expanded:bg-[var(--ds-button-secondary-background)] aria-expanded:text-[color:var(--ds-button-foreground)]",
         ghost:
           "hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:hover:bg-muted/50",
         destructive:
