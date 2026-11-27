@@ -14,6 +14,7 @@ type DictionaryLoaders = {
 const dictionaries: DictionaryLoaders = {
   "us-en": {
     articles: () => import("./dictionaries/us-en/articles.json").then((module) => module.default),
+    designLanguage: () => import("./dictionaries/us-en/designLanguage.json").then((module) => module.default),
     eegToHypnogram: () => import("./dictionaries/us-en/eegToHypnogram.json").then((module) => module.default),
     footer: () => import("./dictionaries/us-en/footer.json").then((module) => module.default),
     home: () => import("./dictionaries/us-en/home.json").then((module) => module.default),
@@ -28,6 +29,7 @@ const dictionaries: DictionaryLoaders = {
   },
   "cn-zh": {
     articles: () => import("./dictionaries/cn-zh/articles.json").then((module) => module.default),
+    designLanguage: () => import("./dictionaries/cn-zh/designLanguage.json").then((module) => module.default),
     eegToHypnogram: () => import("./dictionaries/cn-zh/eegToHypnogram.json").then((module) => module.default),
     footer: () => import("./dictionaries/cn-zh/footer.json").then((module) => module.default),
     home: () => import("./dictionaries/cn-zh/home.json").then((module) => module.default),

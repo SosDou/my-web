@@ -12,6 +12,12 @@
       "label": "关于 WGS-84 与 GCJ-02"
     }
   },
+  "other": {
+    "label": "其他",
+    "designLanguage": {
+      "label": "设计语言"
+    }
+  },
   "contact": {
     "label": "联系我"
   }

@@ -1,0 +1,73 @@
+{
+  "title": "Design language",
+  "description": "Design principles, color, typography, spacing, and component styles for this site.",
+  "intro": "The site's design principles, color, typography, spacing, and components",
+  "tableOfContents": { "ariaLabel": "Design language contents", "title": "Contents" },
+  "sections": {
+    "principles": "Principles",
+    "color": "Color",
+    "type": "Typography",
+    "space": "Space & shape",
+    "components": "Interface patterns"
+  },
+  "principles": {
+    "intro": "The interface uses a clear information hierarchy, shared parameters, and necessary action feedback.",
+    "clarity": { "title": "Clarity", "description": "Headings, body text, and labels have distinct roles. Action labels state what they do." },
+    "rhythm": { "title": "Spacing", "description": "A fixed spacing scale separates content levels and adjacent elements." },
+    "continuity": { "title": "Consistency", "description": "Articles, tools, and navigation share color, type, and component parameters." }
+  },
+  "color": {
+    "intro": "Cyan and pink are brand accents. Background and text use theme-dependent neutrals.",
+    "primary": "Primary accent",
+    "secondary": "Secondary accent",
+    "surface": "Page surface",
+    "muted": "Muted surface",
+    "themeValue": "Theme based"
+  },
+  "type": {
+    "intro": "Interface text uses the system sans-serif font; numbers and similar content use a monospace font. Values below are font size and line height.",
+    "display": "Display text sample",
+    "titleSample": "Page heading sample",
+    "bodySample": "Body text explains content and steps.",
+    "codeSample": "0123456789",
+    "displayLabel": "Display",
+    "titleLabel": "Page title",
+    "bodyLabel": "Body",
+    "codeLabel": "Monospace"
+  },
+  "space": {
+    "intro": "Shared pixel values define spacing and corner radii. Controls use smaller intervals; sections use larger ones.",
+    "spacing": "Spacing scale",
+    "shape": "Corner scale",
+    "square": "Square",
+    "small": "Small",
+    "medium": "Medium",
+    "large": "Large",
+    "pill": "Pill",
+    "full": "Fully rounded"
+  },
+  "components": {
+    "intro": "Components use shared dimensions, radii, and motion values. Borders group content; accent colors identify actions.",
+    "actions": "Actions",
+    "actionsDescription": "Filled actions use dark brand backgrounds with white text; quiet actions use a border or text alone.",
+    "primaryAction": "Primary action",
+    "secondaryAction": "Secondary action",
+    "quietAction": "Quiet action",
+    "cardTitle": "Cards",
+    "cardBody": "Cards group related content with a border, shared padding, and a corner radius.",
+    "textCardTitle": "Clear hierarchy",
+    "textCardBody": "Headings and body text have distinct roles, making content easier to read.",
+    "metricCardLabel": "Body line height",
+    "metricCardValue": "24 px",
+    "metricCardNote": "For continuous reading",
+    "listCardTitle": "Interface elements",
+    "listCardFirst": "Color",
+    "listCardSecond": "Typography",
+    "listCardThird": "Spacing",
+    "motion": "Motion timing",
+    "motionDescription": "Three durations apply to immediate feedback, common transitions, and larger changes.",
+    "fast": "Fast",
+    "normal": "Normal",
+    "slow": "Slow"
+  }
+}

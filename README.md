@@ -19,12 +19,19 @@ my-web/
 │     │  ├─ page.tsx                         # 文章列表页面
 │     │  └─ wgs84-gcj02/page.tsx             # wgs84-gcj02 页面
 │     │
+│     ├─ design-language/page.tsx            # 设计语言页面
+│     │
 │     └─ tools/                              # 工具页面目录
 │        ├─ page.tsx                         # 工具列表页面
 │        └─ eeg-to-hypnogram/page.tsx        # eeg-to-hypnogram 页面                  
 │
 ├─ components/                               # 公共组件目录
 │  ├─ articles/articles.tsx                  # 文章列表
+│  │
+│  ├─ design-language/                       # 设计语言
+│  │  ├─ design-language.module.css          # 样式
+│  │  ├─ design-language.tsx                 # 正文内容
+│  │  └─ table-of-contents.tsx               # 目录
 │  │
 │  ├─ eeg-to-hypnogram/                      # eeg-to-hypnogram 组件
 │  │  ├─ EdfOfflineTool.tsx                  # edf 离线工具
@@ -73,9 +80,7 @@ my-web/
 │  │
 │  └─ dictionaries/                          # 各语言翻译文件目录
 │     ├─ cn-zh/                              # 简体中文翻译内容
-│     │  └─ visualizationWindow.json          # 可视化窗口中文文案
 │     └─ us-en/                              # 美式英语翻译内容
-│        └─ visualizationWindow.json          # 可视化窗口英文文案
 │
 └─ public/                                   # 静态资源目录
    ├─ favicon.ico                            # 网站浏览器图标

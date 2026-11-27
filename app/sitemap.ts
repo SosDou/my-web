@@ -19,6 +19,11 @@ const routes = [
     changeFrequency: "weekly",
     priority: 0.8,
   },
+  {
+    path: "/design-language",
+    changeFrequency: "monthly",
+    priority: 0.5,
+  },
 ] as const;
 
 // 生成网站地图

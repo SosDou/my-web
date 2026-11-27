@@ -1,4 +1,5 @@
 import type articles from "./us-en/articles.json";
+import type designLanguage from "./us-en/designLanguage.json";
 import type eegToHypnogram from "./us-en/eegToHypnogram.json";
 import type footer from "./us-en/footer.json";
 import type home from "./us-en/home.json";
@@ -13,6 +14,7 @@ import type wgs84Gcj02 from "./us-en/wgs84Gcj02.json";
 
 export type Dictionary = {
   articles: typeof articles;
+  designLanguage: typeof designLanguage;
   eegToHypnogram: typeof eegToHypnogram;
   footer: typeof footer;
   home: typeof home;

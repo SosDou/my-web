@@ -12,6 +12,12 @@
       "label": "About WGS-84 and GCJ-02"
     }
   },
+  "other": {
+    "label": "Other",
+    "designLanguage": {
+      "label": "Design language"
+    }
+  },
   "contact": {
     "label": "Contact Me"
   }

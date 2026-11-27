@@ -1,0 +1,73 @@
+{
+  "title": "设计语言",
+  "description": "本站界面的设计原则、色彩、排版、间距与组件样式。",
+  "intro": "本站界面的设计原则，以及色彩、排版、间距和组件",
+  "tableOfContents": { "ariaLabel": "设计语言目录", "title": "目录" },
+  "sections": {
+    "principles": "设计原则",
+    "color": "色彩",
+    "type": "字体排版",
+    "space": "间距与形状",
+    "components": "界面模式"
+  },
+  "principles": {
+    "intro": "界面使用明确的信息层级、统一的参数和必要的操作反馈。",
+    "clarity": { "title": "清晰", "description": "标题、正文和标签按用途区分；操作名称直接说明其作用。" },
+    "rhythm": { "title": "间距", "description": "使用固定的间距尺度区分内容层级和相邻元素。" },
+    "continuity": { "title": "一致", "description": "文章、工具和导航共用色彩、排版与组件参数。" }
+  },
+  "color": {
+    "intro": "青色和粉色用于品牌强调；背景和文字使用随主题变化的中性色。",
+    "primary": "主强调色",
+    "secondary": "次强调色",
+    "surface": "页面底色",
+    "muted": "次级表面",
+    "themeValue": "随主题变化"
+  },
+  "type": {
+    "intro": "界面文字使用系统无衬线字体，数字等内容使用等宽字体。以下数值依次为字号和行高。",
+    "display": "展示文字示例",
+    "titleSample": "页面标题示例",
+    "bodySample": "正文用于说明内容和操作步骤。",
+    "codeSample": "0123456789",
+    "displayLabel": "展示文字",
+    "titleLabel": "页面标题",
+    "bodyLabel": "正文",
+    "codeLabel": "等宽文字"
+  },
+  "space": {
+    "intro": "间距与圆角由统一的像素参数定义。控件使用较小间距，章节使用较大间距。",
+    "spacing": "间距尺度",
+    "shape": "圆角尺度",
+    "square": "直角",
+    "small": "小",
+    "medium": "中",
+    "large": "大",
+    "pill": "胶囊形",
+    "full": "完全圆角"
+  },
+  "components": {
+    "intro": "组件使用共享的尺寸、圆角和动效参数。边框用于划分内容，强调色用于标识操作。",
+    "actions": "操作",
+    "actionsDescription": "实心操作使用深色品牌背景和白色文字；轻量操作保留边框或文字。",
+    "primaryAction": "主要操作",
+    "secondaryAction": "次要操作",
+    "quietAction": "轻量操作",
+    "cardTitle": "卡片",
+    "cardBody": "卡片使用边框、统一的内边距和圆角组织相关内容。",
+    "textCardTitle": "清晰的层级",
+    "textCardBody": "标题和正文按用途区分，便于快速理解内容。",
+    "metricCardLabel": "正文行高",
+    "metricCardValue": "24 px",
+    "metricCardNote": "用于连续阅读",
+    "listCardTitle": "界面要素",
+    "listCardFirst": "色彩",
+    "listCardSecond": "排版",
+    "listCardThird": "间距",
+    "motion": "动效时长",
+    "motionDescription": "动效按反馈范围使用三个时长：即时反馈、一般过渡和较大变化。",
+    "fast": "快速",
+    "normal": "常规",
+    "slow": "慢速"
+  }
+}
