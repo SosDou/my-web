@@ -34,6 +34,10 @@ export default async function Footer({ params }: PageProps) {
       label: footer.tools.label,
       links: [
         {
+          href: `/${lang}/tools/wgs84-gcj02`,
+          label: footer.tools.wgs84Gcj02.label,
+        },
+        {
           href: `/${lang}/tools/eeg-to-hypnogram`,
           label: footer.tools.eegToHypnogram.label,
         },

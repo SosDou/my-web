@@ -2,6 +2,9 @@
   "label": "Footer Navigation",
   "tools": {
     "label": "Tools",
+    "wgs84Gcj02": {
+      "label": "WGS-84 / GCJ-02 Converter"
+    },
     "eegToHypnogram": {
       "label": "EEG to Hypnogram"
     }

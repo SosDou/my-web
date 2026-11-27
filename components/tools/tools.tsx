@@ -21,6 +21,11 @@ export default async function Tools({ params }: PageProps) {
     // 工具列表
     const tools: readonly ToolListItem[] = [
         {
+            href: `/${lang}/tools/wgs84-gcj02`,
+            title: translations.wgs84Gcj02.title,
+            description: translations.wgs84Gcj02.description,
+        },
+        {
             href: `/${lang}/tools/eeg-to-hypnogram`,
             title: translations.eegToHypnogram.title,
             description: translations.eegToHypnogram.description,

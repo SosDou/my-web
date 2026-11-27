@@ -1,6 +1,9 @@
 {
   "label": "网站底部导航",
   "tools": {
+    "wgs84Gcj02": {
+      "label": "WGS-84 / GCJ-02 坐标转换"
+    },
     "label": "工具",
     "eegToHypnogram": {
       "label": "EEG to Hypnogram"

@@ -12,8 +12,21 @@ export interface MapCoordinate {
 
 const GCJ02_ELLIPSOID_A = 6_378_245;
 const GCJ02_ECCENTRICITY_SQUARED = 0.006_693_421_622_965_943;
-const GCJ02_INVERSE_THRESHOLD = 1e-7;
-const GCJ02_INVERSE_MAX_ITERATIONS = 10;
+export const GCJ02_INVERSE_DEFAULT_THRESHOLD = 1e-7;
+export const GCJ02_INVERSE_DEFAULT_ITERATIONS = 10;
+export const GCJ02_INVERSE_MAX_ITERATIONS = 100;
+
+export interface InverseIteration extends MapCoordinate {
+  iteration: number;
+  errorLat: number;
+  errorLng: number;
+}
+
+export interface InverseConversion {
+  coordinate: MapCoordinate;
+  steps: InverseIteration[];
+  converged: boolean;
+}
 
 function isInChinaBBox(lng: number, lat: number): boolean {
   return Number.isFinite(lng)
@@ -71,22 +84,43 @@ export function wgs84ToGcj02(lat: number, lng: number): MapCoordinate {
   return { lat: lat + deltaLat, lng: lng + deltaLng };
 }
 
-export function gcj02ToWgs84(lat: number, lng: number): MapCoordinate {
-  if (!isInChinaBBox(lng, lat)) return { lat, lng };
+export function gcj02ToWgs84WithProgress(
+  lat: number,
+  lng: number,
+  maxIterations = GCJ02_INVERSE_DEFAULT_ITERATIONS,
+  threshold = GCJ02_INVERSE_DEFAULT_THRESHOLD,
+): InverseConversion {
+  if (!Number.isInteger(maxIterations) || maxIterations < 1 || maxIterations > GCJ02_INVERSE_MAX_ITERATIONS) {
+    throw new RangeError(`maxIterations must be an integer from 1 to ${GCJ02_INVERSE_MAX_ITERATIONS}`);
+  }
+  if (!Number.isFinite(threshold) || threshold <= 0 || threshold > 1) {
+    throw new RangeError("threshold must be greater than 0 and no greater than 1 degree");
+  }
+  if (!isInChinaBBox(lng, lat)) return { coordinate: { lat, lng }, steps: [], converged: false };
 
   let wgsLat = lat;
   let wgsLng = lng;
+  const steps: InverseIteration[] = [];
+  let converged = false;
 
-  for (let i = 0; i < GCJ02_INVERSE_MAX_ITERATIONS; i += 1) {
+  for (let i = 0; i < maxIterations; i += 1) {
     const converted = wgs84ToGcj02(wgsLat, wgsLng);
     const deltaLat = converted.lat - lat;
     const deltaLng = converted.lng - lng;
     wgsLat -= deltaLat;
     wgsLng -= deltaLng;
+    steps.push({ iteration: i + 1, lat: wgsLat, lng: wgsLng, errorLat: deltaLat, errorLng: deltaLng });
 
-    if (Math.abs(deltaLat) < GCJ02_INVERSE_THRESHOLD
-      && Math.abs(deltaLng) < GCJ02_INVERSE_THRESHOLD) break;
+    if (Math.abs(deltaLat) < threshold
+      && Math.abs(deltaLng) < threshold) {
+      converged = true;
+      break;
+    }
   }
 
-  return { lat: wgsLat, lng: wgsLng };
+  return { coordinate: { lat: wgsLat, lng: wgsLng }, steps, converged };
+}
+
+export function gcj02ToWgs84(lat: number, lng: number): MapCoordinate {
+  return gcj02ToWgs84WithProgress(lat, lng).coordinate;
 }

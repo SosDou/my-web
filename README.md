@@ -23,7 +23,8 @@ my-web/
 │     │
 │     └─ tools/                              # 工具页面目录
 │        ├─ page.tsx                         # 工具列表页面
-│        └─ eeg-to-hypnogram/page.tsx        # eeg-to-hypnogram 页面                  
+│        ├─ eeg-to-hypnogram/page.tsx        # eeg-to-hypnogram 页面
+│        └─ wgs84-gcj02/page.tsx             # WGS-84 / GCJ-02 坐标转换
 │
 ├─ components/                               # 公共组件目录
 │  ├─ articles/articles.tsx                  # 文章列表
@@ -62,6 +63,7 @@ my-web/
 │  └─ wgs84-gcj02/
 │     ├─ codes.tsx                           # 文章代码与代码块
 │     ├─ coordinate-comparison-map.tsx       # 文章中的可操作地图组件
+│     ├─ coordinate-converter.tsx            # 坐标转换工具
 │     ├─ coordinate-offset-surface.tsx       # 文章中的可操作坐标偏移曲面
 │     ├─ formulas.ts                         # 文章使用的 LaTeX 数学公式
 │     ├─ table-of-contents.tsx               # 文章目录

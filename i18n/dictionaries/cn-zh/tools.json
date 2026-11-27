@@ -1,6 +1,33 @@
 {
   "title": "工具",
   "description": "{{myName}} 开发的在线工具。",
+  "wgs84Gcj02": {
+    "title": "WGS-84 / GCJ-02 坐标转换",
+    "description": "在 WGS-84 与 GCJ-02 坐标系之间双向转换。",
+    "latitude": "纬度",
+    "longitude": "经度",
+    "latitudePlaceholder": "例如 39.908823",
+    "longitudePlaceholder": "例如 116.397470",
+    "switchDirection": "切换方向",
+    "convert": "转换坐标",
+    "iterationLimit": "最大迭代次数（1–100）",
+    "precision": "收敛精度（度）",
+    "invalidIterations": "请输入 1 至 100 之间的整数迭代次数。",
+    "invalidPrecision": "请输入大于 0 且不超过 1 度的收敛精度。",
+    "iterationProgress": "迭代进度",
+    "iteration": "迭代",
+    "error": "最大坐标误差",
+    "converged": "已收敛",
+    "limitReached": "已达到迭代上限",
+    "result": "转换结果",
+    "invalidCoordinates": "请输入有效纬度（−90 至 90）和经度（−180 至 180）。",
+    "outsideChina": "坐标位于支持的中国经纬度范围之外，转换结果保持不变。",
+    "copy": "复制坐标",
+    "copied": "已复制",
+    "copyFailed": "复制失败，请手动复制坐标。",
+    "note": "结果按纬度、经度顺序显示。逆向转换默认最多迭代 10 次，收敛精度为 0.0000001°；精度更高时会显示更多小数位。",
+    "learnMore": "了解转换原理"
+  },
   "eegToHypnogram": {
     "title": "EEG 转换为睡眠分期图",
     "description": "将脑电图(EEG)数据转换为睡眠分期图的在线工具。"

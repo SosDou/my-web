@@ -1,6 +1,33 @@
 {
   "title": "Tools",
   "description": "An online tool developed by {{myName}}.",
+  "wgs84Gcj02": {
+    "title": "WGS-84 / GCJ-02 Coordinate Converter",
+    "description": "Convert coordinates between WGS-84 and GCJ-02 in either direction.",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "latitudePlaceholder": "e.g. 39.908823",
+    "longitudePlaceholder": "e.g. 116.397470",
+    "switchDirection": "Switch direction",
+    "convert": "Convert coordinates",
+    "iterationLimit": "Maximum iterations (1–100)",
+    "precision": "Convergence threshold (degrees)",
+    "invalidIterations": "Enter a whole number of iterations from 1 to 100.",
+    "invalidPrecision": "Enter a convergence threshold greater than 0 and no greater than 1 degree.",
+    "iterationProgress": "Iteration progress",
+    "iteration": "Iteration",
+    "error": "maximum coordinate error",
+    "converged": "Converged",
+    "limitReached": "Iteration limit reached",
+    "result": "Converted coordinates",
+    "invalidCoordinates": "Enter a valid latitude (−90 to 90) and longitude (−180 to 180).",
+    "outsideChina": "Outside the supported China bounding box, coordinates are returned unchanged.",
+    "copy": "Copy coordinates",
+    "copied": "Copied",
+    "copyFailed": "Could not copy the coordinates. Please copy them manually.",
+    "note": "Results are shown as latitude, longitude. Reverse conversion defaults to 10 iterations and a 0.0000001° convergence threshold; smaller thresholds may show more decimal places.",
+    "learnMore": "How the conversion works"
+  },
   "eegToHypnogram": {
     "title": "EEG to Hypnogram",
     "description": "An online tool that converts EEG data into a hypnogram."
