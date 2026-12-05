@@ -41,7 +41,7 @@ export default async function DesignLanguage({ params }: PageProps) {
   ];
 
   return (
-    <article className={`page-container page-shell ${styles.page}`}>
+    <article className={`page-container page-shell relative ${styles.page}`}>
       <Breadcrumb params={params} currentPage={t.title} />
       <TableOfContents
         ariaLabel={t.tableOfContents.ariaLabel}

@@ -51,7 +51,7 @@ export function WGS84GCJ02Article({
     ];
 
     return (
-        <article className="page-container page-shell">
+        <article className="page-container page-shell relative">
             {breadcrumb}
             <TableOfContents
                 ariaLabel={translations.tableOfContents.ariaLabel}
