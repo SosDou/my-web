@@ -1,6 +1,6 @@
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import { ArticleCodeBlock } from "@/components/wgs84-gcj02/codes";
-import { TableOfContents } from "@/components/wgs84-gcj02/table-of-contents";
+import { TableOfContents, type TableOfContentsItem } from "@/components/ui/table-of-contents";
 import { WGS84GCJ02Formulas } from "@/components/wgs84-gcj02/formulas";
 import { CoordinateComparisonMap } from "@/components/wgs84-gcj02/coordinate-comparison-map";
 import { CoordinateOffsetSurface } from "@/components/wgs84-gcj02/coordinate-offset-surface";
@@ -31,34 +31,53 @@ export function WGS84GCJ02Article({
         squareRoot,
         sine,
     } = translations.sections;
+    const tableOfContents: TableOfContentsItem[] = [
+        { id: "article-title", label: translations.title, level: 1 },
+        { id: "what-is-wgs84-gcj02", label: overview.title, level: 2 },
+        { id: "wgs84-gcj02-differences", label: differences.title, level: 2 },
+        { id: "wgs84-gcj02-conversion", label: conversion.title, level: 2 },
+        { id: "conversion-explanation", label: explanation.title, level: 2 },
+        { id: "conversion-constants", label: constants.title, level: 3 },
+        { id: "coordinate-offset-formulas", label: offsetFormulas.title, level: 3 },
+        { id: "wgs84-to-gcj02", label: forward.title, level: 3 },
+        { id: "gcj02-to-wgs84", label: inverse.title, level: 3 },
+        { id: "wait-why", label: origins.title, level: 2 },
+        { id: "part-polynomial", label: polynomial.title, level: 3 },
+        { id: "part-square-root", label: squareRoot.title, level: 3 },
+        { id: "part-sine-disturbance", label: sine.title, level: 3 },
+    ];
 
     return (
         <article className="page-container page-shell">
-            <TableOfContents translations={translations} />
+            <TableOfContents
+                ariaLabel={translations.tableOfContents.ariaLabel}
+                title={translations.tableOfContents.title}
+                items={tableOfContents}
+            />
 
             <div className="article-body mt-[var(--ds-gap-stack-lg)] w-full text-left text-[var(--ds-color-foreground)]">
-                <h1 id="article-title" className="scroll-mt-6">{translations.title}</h1>
+                <h1 id="article-title">{translations.title}</h1>
                 <p>{translations.meta}</p>
 
                 <hr className="my-6 border-t border-[var(--color-border)] max-sm:my-5" />
 
-                <h2 id="what-is-wgs84-gcj02" className="scroll-mt-6">{overview.title}</h2>
+                <h2 id="what-is-wgs84-gcj02">{overview.title}</h2>
                 <p>{overview.wgs84}</p>
                 <p>{overview.gcj02}</p>
 
-                <h2 id="wgs84-gcj02-differences" className="scroll-mt-6">{differences.title}</h2>
+                <h2 id="wgs84-gcj02-differences">{differences.title}</h2>
                 <p>{differences.description}</p>
                 <p>{differences.conclusion}</p>
                 <CoordinateComparisonMap labels={translations.map} mapLabels={mapTranslations} />
 
-                <h2 id="wgs84-gcj02-conversion" className="scroll-mt-6">{conversion.title}</h2>
+                <h2 id="wgs84-gcj02-conversion">{conversion.title}</h2>
                 <p>{conversion.description}</p>
                 <ArticleCodeBlock ariaLabel={translations.codeLanguageLabel} />
 
-                <h2 id="conversion-explanation" className="scroll-mt-6">{explanation.title}</h2>
+                <h2 id="conversion-explanation">{explanation.title}</h2>
                 <p>{explanation.introduction}</p>
 
-                <h3 id="conversion-constants" className="scroll-mt-6">{constants.title}</h3>
+                <h3 id="conversion-constants">{constants.title}</h3>
                 <p className="font-semibold">{constants.chinaRangeTitle}</p>
                 <p>{constants.chinaRangeIntroduction}</p>
                 <MathBlock>{WGS84GCJ02Formulas.chinaBoundsString}</MathBlock>
@@ -69,7 +88,7 @@ export function WGS84GCJ02Article({
                 <MathBlock>{WGS84GCJ02Formulas.aString}</MathBlock>
                 <MathBlock>{WGS84GCJ02Formulas.e2String}</MathBlock>
 
-                <h3 id="coordinate-offset-formulas" className="scroll-mt-6">{offsetFormulas.title}</h3>
+                <h3 id="coordinate-offset-formulas">{offsetFormulas.title}</h3>
                 <p>{offsetFormulas.introduction}</p>
                 <MathBlock>{WGS84GCJ02Formulas.longitudeAndLatitudeToReferencePointOffsetString}</MathBlock>
 
@@ -81,7 +100,7 @@ export function WGS84GCJ02Article({
                 <p>{offsetFormulas.latitudeDescription}</p>
                 <MathBlock>{WGS84GCJ02Formulas.latitudeOffsetFunctionString}</MathBlock>
 
-                <h3 id="wgs84-to-gcj02" className="scroll-mt-6">{forward.title}</h3>
+                <h3 id="wgs84-to-gcj02">{forward.title}</h3>
                 <p className="font-semibold">{forward.initialOffsetTitle}</p>
                 <p>{forward.initialOffsetDescription}</p>
                 <MathBlock>{WGS84GCJ02Formulas.initialLongitudeAndLatitudeOffsetString}</MathBlock>
@@ -109,7 +128,7 @@ export function WGS84GCJ02Article({
                 <MathBlock>{WGS84GCJ02Formulas.wgs84ToGcj02LongitudeAndLatitudeString}</MathBlock>
                 <p>{forward.notation}</p>
 
-                <h3 id="gcj02-to-wgs84" className="scroll-mt-6">{inverse.title}</h3>
+                <h3 id="gcj02-to-wgs84">{inverse.title}</h3>
                 <p>{inverse.introduction}</p>
 
                 <p className="font-semibold">{inverse.initializeTitle}</p>
@@ -138,7 +157,7 @@ export function WGS84GCJ02Article({
                 <MathBlock>{WGS84GCJ02Formulas.gcj02ToWgs84LongitudeAndLatitudeString}</MathBlock>
                 <p>{inverse.summary}</p>
 
-                <h2 id="wait-why" className="scroll-mt-6">{origins.title}</h2>
+                <h2 id="wait-why">{origins.title}</h2>
                 <p>{origins.questionIntroduction}</p>
 
                 <p className="font-semibold">{origins.longitudeTitle}</p>
@@ -154,17 +173,17 @@ export function WGS84GCJ02Article({
                 <p>{origins.longitudeExample}</p>
                 <MathBlock>{WGS84GCJ02Formulas.longitudeOffsetFunctionDescriptionString}</MathBlock>
 
-                <h3 id="part-polynomial" className="scroll-mt-6">{polynomial.title}</h3>
+                <h3 id="part-polynomial">{polynomial.title}</h3>
                 <MathBlock>{WGS84GCJ02Formulas.longitudeOffsetFunctionPolynomialPartString}</MathBlock>
                 <p>{polynomial.description}</p>
                 <p>{polynomial.coefficients}</p>
 
-                <h3 id="part-square-root" className="scroll-mt-6">{squareRoot.title}</h3>
+                <h3 id="part-square-root">{squareRoot.title}</h3>
                 <MathBlock>{WGS84GCJ02Formulas.longitudeOffsetFunctionSquareRootPartString}</MathBlock>
                 <p>{squareRoot.description}</p>
                 <p>{squareRoot.coefficient}</p>
 
-                <h3 id="part-sine-disturbance" className="scroll-mt-6">{sine.title}</h3>
+                <h3 id="part-sine-disturbance">{sine.title}</h3>
                 <MathBlock>{WGS84GCJ02Formulas.longitudeOffsetFunctionSineDisturbancePartString}</MathBlock>
                 <p>{sine.description}</p>
                 <MathBlock>{WGS84GCJ02Formulas.sineFunctionPeriodString}</MathBlock>

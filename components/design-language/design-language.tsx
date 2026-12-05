@@ -1,6 +1,6 @@
 import type { PageProps } from "@/i18n/config";
 import { translation } from "@/i18n/translation";
-import { TableOfContents } from "./table-of-contents";
+import { TableOfContents, type TableOfContentsItem } from "@/components/ui/table-of-contents";
 import styles from "./design-language.module.css";
 
 export default async function DesignLanguage({ params }: PageProps) {
@@ -25,10 +25,27 @@ export default async function DesignLanguage({ params }: PageProps) {
     { label: t.space.large, value: "12 px", previewClass: styles.largeCorner },
     { label: t.space.pill, value: t.space.full, previewClass: styles.fullCorner },
   ];
+  const tableOfContents: TableOfContentsItem[] = [
+    { id: "design-language-title", label: t.title, level: 1 },
+    { id: "principles-title", label: t.sections.principles, level: 2 },
+    { id: "color-title", label: t.sections.color, level: 2 },
+    { id: "type-title", label: t.sections.type, level: 2 },
+    { id: "space-title", label: t.sections.space, level: 2 },
+    { id: "spacing-title", label: t.space.spacing, level: 3 },
+    { id: "shape-title", label: t.space.shape, level: 3 },
+    { id: "components-title", label: t.sections.components, level: 2 },
+    { id: "actions-title", label: t.components.actions, level: 3 },
+    { id: "cards-title", label: t.components.cardTitle, level: 3 },
+    { id: "motion-title", label: t.components.motion, level: 3 },
+  ];
 
   return (
     <article className={`page-container page-shell ${styles.page}`}>
-      <TableOfContents translations={t} />
+      <TableOfContents
+        ariaLabel={t.tableOfContents.ariaLabel}
+        title={t.tableOfContents.title}
+        items={tableOfContents}
+      />
       <header className={styles.intro}>
         <h1 id="design-language-title">{t.title}</h1>
         <p>{t.intro}</p>

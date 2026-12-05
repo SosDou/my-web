@@ -31,8 +31,7 @@ my-web/
 │  │
 │  ├─ design-language/                       # 设计语言
 │  │  ├─ design-language.module.css          # 样式
-│  │  ├─ design-language.tsx                 # 正文内容
-│  │  └─ table-of-contents.tsx               # 目录
+│  │  └─ design-language.tsx                 # 正文内容
 │  │
 │  ├─ eeg-to-hypnogram/                      # eeg-to-hypnogram 组件
 │  │  ├─ EdfOfflineTool.tsx                  # edf 离线工具
@@ -58,6 +57,7 @@ my-web/
 │  │  ├─ button.tsx                          # 按钮
 │  │  ├─ code-block.tsx                      # 代码块
 │  │  ├─ math-block.tsx                      # LaTeX 数学公式 (katex)
+│  │  ├─ table-of-contents.tsx               # 文章目录
 │  │  └─ visualization-window.tsx            # 可视化窗口
 │  │
 │  └─ wgs84-gcj02/
@@ -66,7 +66,6 @@ my-web/
 │     ├─ coordinate-converter.tsx            # 坐标转换工具
 │     ├─ coordinate-offset-surface.tsx       # 文章中的可操作坐标偏移曲面
 │     ├─ formulas.ts                         # 文章使用的 LaTeX 数学公式
-│     ├─ table-of-contents.tsx               # 文章目录
 │     ├─ transform.ts                        # 地图组件中使用的坐标转换函数
 │     └─ wgs84-gcj02.tsx                     # wgs84-gcj02 文章
 │

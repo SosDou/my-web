@@ -225,6 +225,7 @@ html[data-theme="dark"] .shiki-token {
 .article-body > h4 { font-size: var(--ds-text-subtitle-size); line-height: var(--ds-text-subtitle-line); }
 .article-body > h5, .article-body > h6 { font-size: var(--ds-text-body-sm-size); line-height: var(--ds-text-body-sm-line); }
 .article-body > h1, .article-body > h2, .article-body > h3, .article-body > h4, .article-body > h5, .article-body > h6 { font-weight: var(--ds-weight-semibold); }
+.article-body > :is(h1, h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--ds-nav-height) + var(--ds-space-24)); }
 .article-body pre { max-width: 100%; overflow-x: auto; }
 .article-body .katex-display { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 .tool-body { display: flex; flex-direction: column; align-items: center; gap: var(--ds-gap-stack-lg); text-align: center; }
