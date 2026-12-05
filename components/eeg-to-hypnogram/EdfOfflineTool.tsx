@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import { HypnogramPainter } from "./HypnogramPainter";
 import { LuArrowRight, LuGithub } from "react-icons/lu";
@@ -31,10 +31,11 @@ type WorkerMessage =
 const MAX_FILE_SIZE_BYTES = 500 * 1024 * 1024;
 
 type EdfOfflineToolProps = {
+    breadcrumb?: ReactNode;
     translations: Dictionary["eegToHypnogram"];
 };
 
-export function EdfOfflineTool({ translations }: EdfOfflineToolProps) {
+export function EdfOfflineTool({ translations, breadcrumb }: EdfOfflineToolProps) {
 
     // 文件输入框引用
     const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -204,6 +205,7 @@ export function EdfOfflineTool({ translations }: EdfOfflineToolProps) {
     return (
         // 页面整体区域
         <section className="page-container page-shell tool-body">
+            {breadcrumb}
             {/* 页面头部 */}
             <header className="flex max-w-[var(--ds-reading-max)] flex-col items-center gap-[var(--ds-gap-title-description)]">
                 {/* 页面标题 */}

@@ -54,6 +54,7 @@ my-web/
 │  │  │  ├─ map-theme.tsx                    # 地图主题组件
 │  │  │  └─ map.tsx                          # 对外保留的地图组件
 │  │  │
+│  │  ├─ breadcrumb.tsx                      # 面包屑
 │  │  ├─ button.tsx                          # 按钮
 │  │  ├─ code-block.tsx                      # 代码块
 │  │  ├─ math-block.tsx                      # LaTeX 数学公式 (katex)

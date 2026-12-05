@@ -1,4 +1,5 @@
 import { EdfOfflineTool } from "@/components/eeg-to-hypnogram/EdfOfflineTool";
+import Breadcrumb from "@/components/ui/breadcrumb";
 import { PageProps } from "@/i18n/config";
 import { translation } from "@/i18n/translation";
 import { Metadata } from "next";
@@ -27,6 +28,9 @@ export default async function EegToHypnogram({ params }: PageProps) {
     const eegToHypnogram = await translation(params, "eegToHypnogram");
 
     return (
-        <EdfOfflineTool translations={eegToHypnogram} />
+        <EdfOfflineTool
+            translations={eegToHypnogram}
+            breadcrumb={<Breadcrumb params={params} section="tools" currentPage={eegToHypnogram.title} />}
+        />
     );
 }

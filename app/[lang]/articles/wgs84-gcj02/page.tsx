@@ -1,4 +1,5 @@
 import { PageProps } from "@/i18n/config";
+import Breadcrumb from "@/components/ui/breadcrumb";
 import { translation } from "@/i18n/translation";
 import { Metadata } from "next";
 import { WGS84GCJ02Article } from "@/components/wgs84-gcj02/wgs84-gcj02";
@@ -32,6 +33,7 @@ export default async function Wgs84Gcj02({ params }: PageProps) {
 
     return (
         <WGS84GCJ02Article
+            breadcrumb={<Breadcrumb params={params} section="articles" currentPage={wgs84Gcj02.title} />}
             mapTranslations={map}
             translations={wgs84Gcj02}
             visualizationTranslations={visualizationWindow}

@@ -1,4 +1,5 @@
 import type { Dictionary } from "@/i18n/dictionaries/types";
+import type { ReactNode } from "react";
 import { ArticleCodeBlock } from "@/components/wgs84-gcj02/codes";
 import { TableOfContents, type TableOfContentsItem } from "@/components/ui/table-of-contents";
 import { WGS84GCJ02Formulas } from "@/components/wgs84-gcj02/formulas";
@@ -7,12 +8,14 @@ import { CoordinateOffsetSurface } from "@/components/wgs84-gcj02/coordinate-off
 import { MathBlock } from "../ui/math-block";
 
 type WGS84GCJ02ArticleProps = {
+    breadcrumb?: ReactNode;
     mapTranslations: Dictionary["map"];
     translations: Dictionary["wgs84Gcj02"];
     visualizationTranslations: Dictionary["visualizationWindow"];
 };
 
 export function WGS84GCJ02Article({
+    breadcrumb,
     mapTranslations,
     translations,
     visualizationTranslations,
@@ -49,6 +52,7 @@ export function WGS84GCJ02Article({
 
     return (
         <article className="page-container page-shell">
+            {breadcrumb}
             <TableOfContents
                 ariaLabel={translations.tableOfContents.ariaLabel}
                 title={translations.tableOfContents.title}

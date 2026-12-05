@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useState, type FormEvent, type ReactNode } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import type { Dictionary } from "@/i18n/dictionaries/types";
@@ -22,7 +22,7 @@ function formatCoordinate(value: number, digits = 8): string {
   return value.toFixed(digits);
 }
 
-export function CoordinateConverter({ labels, articleHref }: { labels: Labels; articleHref: string }) {
+export function CoordinateConverter({ labels, articleHref, breadcrumb }: { labels: Labels; articleHref: string; breadcrumb?: ReactNode }) {
   const [direction, setDirection] = useState<Direction>("forward");
   const [latitude, setLatitude] = useState("");
   const [longitude, setLongitude] = useState("");
@@ -110,6 +110,7 @@ export function CoordinateConverter({ labels, articleHref }: { labels: Labels; a
 
   return (
     <section className="page-container page-shell w-full text-[var(--ds-color-foreground)]">
+      {breadcrumb}
       <div className="mx-auto max-w-[var(--ds-reading-max)]">
         <h1 className="page-title">{labels.title}</h1>
         <p className="mt-[var(--ds-gap-title-description)] text-ds-body text-[var(--ds-color-muted-foreground)]">{labels.description}</p>

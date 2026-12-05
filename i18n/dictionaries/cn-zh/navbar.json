@@ -2,5 +2,6 @@
   "home": "首页",
   "tools": "工具",
   "articles": "文章",
-  "label": "网站导航"
+  "label": "网站导航",
+  "breadcrumbLabel": "面包屑导航"
 }

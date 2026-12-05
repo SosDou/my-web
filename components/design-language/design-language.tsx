@@ -1,4 +1,5 @@
 import type { PageProps } from "@/i18n/config";
+import Breadcrumb from "@/components/ui/breadcrumb";
 import { translation } from "@/i18n/translation";
 import { TableOfContents, type TableOfContentsItem } from "@/components/ui/table-of-contents";
 import styles from "./design-language.module.css";
@@ -41,6 +42,7 @@ export default async function DesignLanguage({ params }: PageProps) {
 
   return (
     <article className={`page-container page-shell ${styles.page}`}>
+      <Breadcrumb params={params} currentPage={t.title} />
       <TableOfContents
         ariaLabel={t.tableOfContents.ariaLabel}
         title={t.tableOfContents.title}

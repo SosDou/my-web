@@ -1,4 +1,5 @@
 import type { PageProps } from "@/i18n/config";
+import Breadcrumb from "@/components/ui/breadcrumb";
 import { translation } from "@/i18n/translation";
 import Link from "next/link";
 import { LuChevronRight } from "react-icons/lu";
@@ -34,6 +35,7 @@ export default async function Tools({ params }: PageProps) {
 
     return (
         <section className="page-container page-shell w-full">
+            <Breadcrumb params={params} section="tools" />
             <h1 className="page-title text-[var(--ds-color-foreground)]">{translations.title}</h1>
 
             <ul className="list-panel w-full list-none p-0" aria-label={translations.title}>

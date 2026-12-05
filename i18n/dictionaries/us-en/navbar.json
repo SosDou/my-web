@@ -2,5 +2,6 @@
   "home": "Home",
   "tools": "Tools",
   "articles": "Articles",
-  "label": "Main Navigation"
+  "label": "Main Navigation",
+  "breadcrumbLabel": "Breadcrumb"
 }
