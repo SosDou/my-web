@@ -42,5 +42,9 @@
     "noFileSelected": "请先选择一个 EDF 文件。",
     "workerNotReady": "离线推理 Worker 尚未初始化。",
     "workerLoadFailed": "离线推理 Worker 加载失败"
+  },
+  "modelNotice": {
+    "title": "说明",
+    "body": "这是一个随机森林推理模型，在特定数据集中的准确率约为 80%。本模型不能用于医疗诊断，请勿将其作为专业医疗建议的替代品。"
   }
 }

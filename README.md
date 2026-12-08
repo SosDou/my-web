@@ -34,15 +34,20 @@ my-web/
 │  │  └─ design-language.tsx                 # 正文内容
 │  │
 │  ├─ eeg-to-hypnogram/                      # eeg-to-hypnogram 组件
-│  │  ├─ EdfOfflineTool.tsx                  # edf 离线工具
-│  │  ├─ HypnogramPainter.css                # hypnogram 绘图工具局部样式
-│  │  └─ HypnogramPainter.tsx                # hypnogram 绘图工具
+│  │  ├─ description.module.css              # 说明区样式
+│  │  ├─ description.tsx                     # 说明区
+│  │  ├─ edf-offline-tool.tsx                # EDF 离线工具
+│  │  ├─ hypnogram-csv.ts                    # Hypnogram CSV 解析
+│  │  ├─ hypnogram-painter.css               # Hypnogram 图表样式
+│  │  ├─ hypnogram-painter.tsx               # Hypnogram 图表
+│  │  └─ use-edf-prediction.ts               # EDF 推理状态与 Worker 管理
 │  │
 │  ├─ footer/footer.tsx                        # 页脚
 │  ├─ language-switcher/language-switcher.tsx  # 语言选择器
 │  ├─ navbar/navbar.tsx                        # 顶部导航栏
 │  │
 │  ├─ theme-switcher/
+│  │  ├─ theme-initializer.tsx               # 在页面首次绘制前应用已保存的主题或系统主题
 │  │  ├─ theme-switcher-client.tsx           # 主题切换结构与逻辑
 │  │  └─ theme-switcher.tsx                  # 对外暴露的主题切换器
 │  │

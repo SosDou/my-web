@@ -1,4 +1,4 @@
-import { EdfOfflineTool } from "@/components/eeg-to-hypnogram/EdfOfflineTool";
+import { EdfOfflineTool } from "@/components/eeg-to-hypnogram/edf-offline-tool";
 import Breadcrumb from "@/components/ui/breadcrumb";
 import { PageProps } from "@/i18n/config";
 import { translation } from "@/i18n/translation";

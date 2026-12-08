@@ -1,0 +1,25 @@
+.warningIcon {
+    transform-origin: 50% 65%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .warningIcon {
+        animation: warning-shake 3050ms ease-in-out infinite;
+    }
+}
+
+/* 图标在 650 毫秒后停止摇动，并保持静止直到下一轮动画。 */
+@keyframes warning-shake {
+    0% {
+        transform: rotate(0deg);
+        animation-timing-function: ease-out;
+    }
+
+    1.68% { transform: rotate(-12deg); }
+    5.23% { transform: rotate(9.19deg); }
+    8.78% { transform: rotate(-7.04deg); }
+    12.34% { transform: rotate(5.39deg); }
+    15.89% { transform: rotate(-4.13deg); }
+    18.87% { transform: rotate(1.93deg); }
+    21.31%, 100% { transform: rotate(0deg); }
+}

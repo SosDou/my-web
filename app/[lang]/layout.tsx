@@ -1,5 +1,6 @@
 import Footer from "@/components/footer/footer";
 import Navbar from "@/components/navbar/navbar";
+import ThemeInitializer from "@/components/theme-switcher/theme-initializer";
 import { htmlLangMap, PageParams, PageProps } from "@/i18n/config";
 import "@/app/global.css";
 import "katex/dist/katex.min.css";
@@ -7,26 +8,6 @@ import { translation } from "@/i18n/translation";
 import { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 import 'maplibre-gl/dist/maplibre-gl.css';
-
-const themeInitializationScript = `
-  (() => {
-    try {
-      const savedTheme = window.localStorage.getItem("theme");
-      const theme = savedTheme === "light" || savedTheme === "dark"
-        ? savedTheme
-        : "system";
-      const resolvedTheme = theme === "system"
-        ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
-        : theme;
-
-      document.documentElement.dataset.theme = resolvedTheme;
-    } catch {
-      document.documentElement.dataset.theme = window.matchMedia("(prefers-color-scheme: dark)").matches
-        ? "dark"
-        : "light";
-    }
-  })();
-`;
 
 type RootLayoutProps = {
   children: React.ReactNode,
@@ -63,10 +44,8 @@ export default async function RootLayout({
 
   return (
     <html lang={htmlLang} suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeInitializationScript }} />
-      </head>
       <body>
+        <ThemeInitializer />
         <Navbar params={params} />
 
         <main className="site-main">

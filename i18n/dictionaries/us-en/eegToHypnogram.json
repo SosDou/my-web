@@ -42,5 +42,9 @@
     "noFileSelected": "Please select an EDF file first.",
     "workerNotReady": "The offline inference worker has not been initialized.",
     "workerLoadFailed": "Failed to load the offline inference worker."
+  },
+  "modelNotice": {
+    "title": "About",
+    "body": "This tool uses a random forest inference model with an accuracy of approximately 80% on a specific dataset. It is not intended for medical diagnosis and should not replace professional medical advice."
   }
 }
